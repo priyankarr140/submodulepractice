@@ -1,0 +1,9 @@
+[submodule "testA/testD"]
+	path = testA/testD
+	url = file://D:/2025/Coforge/September batch/gitsubmodulepractice/testA/testD
+[submodule "testA/testB"]
+	path = testA/testB
+	url = file://D:/2025/Coforge/September batch/gitsubmodulepractice/testA/testB
+[submodule "testA/testC"]
+	path = testA/testC
+	url = file://D:/2025/Coforge/September batch/gitsubmodulepractice/testA/testC
